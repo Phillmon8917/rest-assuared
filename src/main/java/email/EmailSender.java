@@ -15,12 +15,12 @@ import java.time.format.DateTimeFormatter;
 
 public class EmailSender {
 
-    private static final String SMTP_HOST = "smtp.standardbank.co.za";
-    private static final String SMTP_PORT = "587";
-    private static final String USERNAME = "Philimon.Motsinoni@standardbank.co.za";
-    private static final String PASSWORD = DecodeUtil.decode64("QE1wMDYwNjI1NTk1NQ==");
-    private static final String FROM_EMAIL = "Philimon.Motsinoni@standardbank.co.za";
-    private static final String TO_EMAIL = "savelo.khosa@standardbank.co.za";
+    private static final String SMTP_HOST = "";
+    private static final String SMTP_PORT = "";
+    private static final String USERNAME = "";
+    private static final String PASSWORD = DecodeUtil.decode64();
+    private static final String FROM_EMAIL = "";
+    private static final String TO_EMAIL = "";
     private static final String DIR_PATH = "src/main/java/logs";
     private static final int FILES_TO_ATTACH = PropertyUtil.getConfig().numberOfFilesToAttachOnEmail();
 
